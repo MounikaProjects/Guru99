@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Master Suite]">
+  <listeners>
+    <listener class-name="utilites.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="master(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="testCases.TC02_login_Invalidcred">
+        <methods>
+          <include name="teardown"/>
+          <include name="Invalidlogin"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.TC02_login_Invalidcred -->
+    </classes>
+  </test> <!-- master(failed) -->
+</suite> <!-- Failed suite [Master Suite] -->

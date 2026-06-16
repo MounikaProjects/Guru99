@@ -1,0 +1,17 @@
+2026-06-14 20:26:54 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Bhavya sri\eclipse-workspace\guru99\test-output\testng-failed.xml"
+2026-06-14 20:26:54 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Bhavya sri\eclipse-workspace\guru99\test-output\testng-failed.xml
+
+2026-06-14 20:27:32 INFO  TC02_login_Invalidcred:17 - <---- App URL is launched ---->
+2026-06-14 20:27:50 ERROR TC02_login_Invalidcred:25 - login is failed
+2026-06-14 20:27:50 DEBUG TC02_login_Invalidcred:27 - Expected result is "Welcome To Manager's Page of Guru99 Bank" but actual is "User or Password is not valid"
+2026-06-14 20:34:00 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Bhavya sri\eclipse-workspace\guru99\testng.xml"
+2026-06-14 20:34:00 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Bhavya sri\eclipse-workspace\guru99\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-06-14 20:34:25 INFO  TC02_login_Invalidcred:17 - <---- App URL is launched ---->
+2026-06-14 20:34:27 ERROR TC02_login_Invalidcred:25 - login is failed
+2026-06-14 20:34:27 DEBUG TC02_login_Invalidcred:27 - Expected result is "Welcome To Manager's Page of Guru99 Bank" but actual is "User or Password is not valid"
+2026-06-14 21:41:37 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\Bhavya sri\eclipse-workspace\guru99\testng.xml"
+2026-06-14 21:41:37 WARN  TestNGContentHandler:133 - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Bhavya sri\eclipse-workspace\guru99\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-06-14 21:42:25 INFO  TC02_login_Invalidcred:17 - <---- App URL is launched ---->
+2026-06-14 21:42:26 ERROR TC02_login_Invalidcred:25 - login is failed
+2026-06-14 21:42:26 DEBUG TC02_login_Invalidcred:27 - Expected result is "Welcome To Manager's Page of Guru99 Bank" but actual is "User or Password is not valid"

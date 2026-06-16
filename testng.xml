@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Master Suite">
+
+<listeners>
+	<listener class-name="utilites.ExtentReportManager"/>
+</listeners>
+  <test thread-count="5" name="master">
+  
+  <parameter name="browser" value="chrome"/>
+  <classes>
+   		<!-- <class name="testCases.TC01_login_validcreds"/> -->
+   		<class name="testCases.TC02_login_Invalidcred"/>
+  </classes>
+  
+ <!-- <parameters name="browser" value="chrome"/>
+   
+   +<classes>
+   		<class name=""/>
+  </classes> --> 
+  
+  </test> <!-- master -->
+</suite> <!-- Suite -->
